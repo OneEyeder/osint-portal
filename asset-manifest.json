@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/osint-portal/static/css/main.5db7eaea.css",
+    "main.js": "/osint-portal/static/js/main.fb41de33.js",
+    "index.html": "/osint-portal/index.html",
+    "main.5db7eaea.css.map": "/osint-portal/static/css/main.5db7eaea.css.map",
+    "main.fb41de33.js.map": "/osint-portal/static/js/main.fb41de33.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5db7eaea.css",
+    "static/js/main.fb41de33.js"
+  ]
+}
